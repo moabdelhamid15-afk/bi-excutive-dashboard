@@ -2,7 +2,9 @@
 
 An interactive executive dashboard for a real UK online retailer, built with **Streamlit** and **Plotly** for BIDM Section 5, Assignment 3.
 
-**Live app:** `https://<your-app-name>.streamlit.app` ← replace this line with your deployed URL after Step 4 below.
+**Live report (GitHub Pages):** https://moabdelhamid15-afk.github.io/bi-excutive-dashboard/  
+**Repository:** https://github.com/moabdelhamid15-afk/bi-excutive-dashboard  
+**Interactive app:** Streamlit Community Cloud deploy from branch `main`, main file `app.py`.
 
 ![Executive overview](screenshots/01_overview.png)
 
