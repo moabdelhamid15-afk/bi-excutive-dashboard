@@ -1,0 +1,6 @@
+# Runtime dependencies for the dashboard.
+# Install with:  pip install -r requirements.txt
+streamlit>=1.50,<2
+plotly>=5.18
+pandas>=2.0
+numpy>=1.24

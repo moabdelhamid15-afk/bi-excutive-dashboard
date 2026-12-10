@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments - never commit these
+.venv/
+venv/
+env/
+
+# Secrets - never commit these
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebooks and caches
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Raw source workbook (43.5 MB). Rebuild the clean CSV with scripts/prepare_data.py
+online_retail_II.xlsx
